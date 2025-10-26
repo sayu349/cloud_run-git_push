@@ -1,0 +1,1 @@
+git clone https://sayu349:{github_pat_xxx}@github.com/sayu349/test.git
